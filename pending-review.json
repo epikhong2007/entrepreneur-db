@@ -1,6 +1,6 @@
 {
-  "lastCheck": "2026-11-28T08:41:46.994522",
-  "totalDetected": 2,
+  "lastCheck": "2026-11-29T08:21:03.848641",
+  "totalDetected": 3,
   "items": [
     {
       "personId": "p005",
@@ -16,14 +16,27 @@
       "reviewed": false
     },
     {
-      "personId": "p016",
-      "personName": "李斌",
+      "personId": "p020",
+      "personName": "陈向东",
       "detectedEvent": "入职",
       "eventType": "join",
-      "company": "车主行列",
-      "title": "#李娜现身2026广州车展蔚来展台 李娜亮相广州车展，成为ES8玄金揽月特别版首位车主。她笑称身边有朋友从ES6换到 ES8，自己如今也加入车主行列，还和李斌约定：网球社群满100个，就来和大家打球。 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8taFRXX1Rnajd5b2JjOUlpX2lqOGJxMmR1Ym1TVFRsVkFOUTAwZkNzMFBRYmdvUFNJeWkwSmY0aTlDbkNoMnNBY1hzdEFTdnVHUmxz?oc=5",
-      "date": "Fri, 27 Nov 2026 10:38:32 GMT",
+      "company": "新东方是他明明在读硕士",
+      "title": "﻿高途CEO陈向东早年师范中专毕业 加入新东方是他明明在读硕士 - 手机新浪网",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR2RzMHJxUmNkSDhGOUpJbFpjakRRMFB0Z1FiWHRHM3NaRUZIbjE5NFRUd0VyTE1XVTk1WmtuUHhNZXRsZ29LX0VzRmhTYlpQNEtMTGEtT0t4eV8yQTA3OVRycWY1UXhvR2J1ZmhUS0YwcFItMmVVN0hQLVcyVTAwelZkX1hPVGVnaUVnX1ptLXVqekFN?oc=5",
+      "date": "Sat, 28 Nov 2026 10:42:54 GMT",
+      "source": "Google News",
+      "confidence": "medium",
+      "reviewed": false
+    },
+    {
+      "personId": "p020",
+      "personName": "陈向东",
+      "detectedEvent": "入职",
+      "eventType": "join",
+      "company": "新东方是他明明在读硕士",
+      "title": "﻿高途CEO陈向东早年师范中专毕业 加入新东方是他明明在读硕士 - 手机新浪网",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR2RzMHJxUmNkSDhGOUpJbFpjakRRMFB0Z1FiWHRHM3NaRUZIbjE5NFRUd0VyTE1XVTk1WmtuUHhNZXRsZ29LX0VzRmhTYlpQNEtMTGEtT0t4eV8yQTA3OVRycWY1UXhvR2J1ZmhUS0YwcFItMmVVN0hQLVcyVTAwelZkX1hPVGVnaUVnX1ptLXVqekFN?oc=5",
+      "date": "Sat, 28 Nov 2026 10:42:54 GMT",
       "source": "Google News",
       "confidence": "medium",
       "reviewed": false
