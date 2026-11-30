@@ -1,40 +1,14 @@
 {
-  "lastCheck": "2026-11-29T08:21:03.848641",
-  "totalDetected": 3,
+  "lastCheck": "2026-11-30T09:29:58.093118",
+  "totalDetected": 1,
   "items": [
     {
-      "personId": "p005",
-      "personName": "雷军",
-      "detectedEvent": "离职",
-      "eventType": "leave",
-      "company": "别只怪同行挖人|董明珠|魏建军|邓晓博|",
-      "title": "董明珠看不上雷军？员工离职别只怪同行挖人|董明珠|魏建军|邓晓博|卢陆群|雷军|小米|格力|朱磊|马云_新浪新闻 - 手机新浪网",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyQ09VZFZrZ1BldHNIQXhPVGVZdjdiOFRleUNVbFc3OWV3dXNZU3kxZllDLVVRdjNBM3FFMGRqVDltcFFBdHFIT0ktbGJqMWhiSks4MUQ2QkQyWDJfbjRvME5WSQ?oc=5",
-      "date": "Fri, 27 Nov 2026 07:16:00 GMT",
-      "source": "Google News",
-      "confidence": "medium",
-      "reviewed": false
-    },
-    {
       "personId": "p020",
       "personName": "陈向东",
       "detectedEvent": "入职",
       "eventType": "join",
       "company": "新东方是他明明在读硕士",
-      "title": "﻿高途CEO陈向东早年师范中专毕业 加入新东方是他明明在读硕士 - 手机新浪网",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR2RzMHJxUmNkSDhGOUpJbFpjakRRMFB0Z1FiWHRHM3NaRUZIbjE5NFRUd0VyTE1XVTk1WmtuUHhNZXRsZ29LX0VzRmhTYlpQNEtMTGEtT0t4eV8yQTA3OVRycWY1UXhvR2J1ZmhUS0YwcFItMmVVN0hQLVcyVTAwelZkX1hPVGVnaUVnX1ptLXVqekFN?oc=5",
-      "date": "Sat, 28 Nov 2026 10:42:54 GMT",
-      "source": "Google News",
-      "confidence": "medium",
-      "reviewed": false
-    },
-    {
-      "personId": "p020",
-      "personName": "陈向东",
-      "detectedEvent": "入职",
-      "eventType": "join",
-      "company": "新东方是他明明在读硕士",
-      "title": "﻿高途CEO陈向东早年师范中专毕业 加入新东方是他明明在读硕士 - 手机新浪网",
+      "title": "﻿高途CEO陈向东早年师范中专毕业 加入新东方是他明明在读硕士 - 新浪网",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR2RzMHJxUmNkSDhGOUpJbFpjakRRMFB0Z1FiWHRHM3NaRUZIbjE5NFRUd0VyTE1XVTk1WmtuUHhNZXRsZ29LX0VzRmhTYlpQNEtMTGEtT0t4eV8yQTA3OVRycWY1UXhvR2J1ZmhUS0YwcFItMmVVN0hQLVcyVTAwelZkX1hPVGVnaUVnX1ptLXVqekFN?oc=5",
       "date": "Sat, 28 Nov 2026 10:42:54 GMT",
       "source": "Google News",
