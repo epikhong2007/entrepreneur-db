@@ -1,16 +1,29 @@
 {
-  "lastCheck": "2026-12-10T15:04:34.972059",
-  "totalDetected": 1,
+  "lastCheck": "2026-12-21T06:55:25.659781",
+  "totalDetected": 2,
   "items": [
     {
       "personId": "p016",
       "personName": "李斌",
       "detectedEvent": "入职",
       "eventType": "join",
-      "company": "蔚来换电",
-      "title": "李斌欢迎更多车企加入蔚来换电 - 汽车之家",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XcmJUUTE4eDdUNC1tNnRCV2dZeVQyT0tXek9XVXV6cmNhTWppMGRDWlg2S3Y1LTVpRzlJLTQ3UWsyZkNGZVB0N0c2d1d5b20tNzIzbW1iS183aThTQkE?oc=5",
-      "date": "Tue, 08 Dec 2026 06:44:04 GMT",
+      "company": "",
+      "title": "蔚来李斌：换电是解决车电不同寿的终极解决方案，非常乐于看到更多汽车厂商加入 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RUzgwV0JtZ2JFQ2t5RFNjNFVBQy1fN0pJbE90Z2lEMVFLSGtfNW5XZXRpT2JESjF3ZFNzQVVuX045Z2I4SlU3MVRieW5oZExSUjJCMG5MTlhDQVVodEFhdHQxbHkxTWpDeG9HMDdUTWJvWnNwRTZyOEtCalZrUQ?oc=5",
+      "date": "Sun, 20 Dec 2026 11:22:16 GMT",
+      "source": "Google News",
+      "confidence": "medium",
+      "reviewed": false
+    },
+    {
+      "personId": "p016",
+      "personName": "李斌",
+      "detectedEvent": "入职",
+      "eventType": "join",
+      "company": "",
+      "title": "蔚来李斌：换电是解决车电不同寿的终极解决方案，非常乐于看到更多汽车厂商加入 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VZkV5OGdrNUNYWUh4TEpubl9seGFqSWNqdG5PcmRlN1g0U0cxaWJxNExsNkVZZ1RueDJmQVNkWGRjdWpKNGg5MjlEV0g?oc=5",
+      "date": "Sun, 20 Dec 2026 08:06:38 GMT",
       "source": "Google News",
       "confidence": "medium",
       "reviewed": false
