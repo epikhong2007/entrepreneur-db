@@ -1,6 +1,6 @@
 {
-  "lastCheck": "2026-12-22T07:19:47.546743",
-  "totalDetected": 5,
+  "lastCheck": "2026-12-23T06:54:47.570026",
+  "totalDetected": 7,
   "items": [
     {
       "personId": "p001",
@@ -16,14 +16,14 @@
       "reviewed": false
     },
     {
-      "personId": "p016",
-      "personName": "李斌",
+      "personId": "p001",
+      "personName": "张一鸣",
       "detectedEvent": "入职",
       "eventType": "join",
-      "company": "换电阵营",
-      "title": "【视频】为什么越来越多的企业加入换电阵营？李斌谈换电模式的行业价值 - 汽车之家",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FZ01tZmJJREQ4OVJrNUlTWGNYRTNGMThJVGlmRGR1Q0IxMzIwbmlwcFdtaUd0cFhCRW5wcXY0V2lQMXh3NTdBc1Nlc3VkLUg5SWJZckJJXzVwTlNFVTZJdmZfRnlsbnV4LVNz?oc=5",
-      "date": "Tue, 22 Dec 2026 05:32:37 GMT",
+      "company": "海问北京办公室",
+      "title": "张一鸣加入海问北京办公室 担任银行融资业务合伙人 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tVExiS2d1UXFpSmV1X1RYZ2lkTmZ0bm5ERFFCUjdHbkIwWDI0N21QdXQ2RUljdGE4TlFXTFZQeUZtWmRjbU1mdTFUcXE?oc=5",
+      "date": "Tue, 22 Dec 2026 05:37:36 GMT",
       "source": "Google News",
       "confidence": "medium",
       "reviewed": false
@@ -46,10 +46,36 @@
       "personName": "李斌",
       "detectedEvent": "入职",
       "eventType": "join",
+      "company": "换电阵营",
+      "title": "【视频】为什么越来越多的企业加入换电阵营？李斌谈换电模式的行业价值 - 汽车之家",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLUEE1R2xnd0toRGg2Sm1oWk0wU0pLdGJQSEV1U2hmTzliclhqZFdyWW1EZXM4QXRVQjhoVnlNcW9PYjZqNWtSS0ljdWNPT1FTZWgyOXkyb25VM2s?oc=5",
+      "date": "Tue, 22 Dec 2026 05:32:36 GMT",
+      "source": "Google News",
+      "confidence": "medium",
+      "reviewed": false
+    },
+    {
+      "personId": "p016",
+      "personName": "李斌",
+      "detectedEvent": "入职",
+      "eventType": "join",
       "company": "",
-      "title": "蔚来李斌：换电是解决车电不同寿的终极解决方案，非常乐于看到更多汽车厂商加入 - 腾讯新闻",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yNnVOTVU4aU94V1hhZ0tpQnB5VU1fYjVWUlZhTW1Tb3BJV3laYnBFQWxua0pmMlNzU21SdmNPaDJIaWNWcTYyaVdGcGc1YWRrRWF0dzFB?oc=5",
-      "date": "Sun, 20 Dec 2026 08:10:13 GMT",
+      "title": "蔚来李斌：换电是解决车电不同寿的终极解决方案，非常乐于看到更多汽车厂商加入 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFNhZEdKbmdTckdqODZ3aDF0cUZGX012WjdkRHFkZG9iZ2xxejlKVXFEQ0FKcXVVRWlpcGRabmJYZUF3OXVSNXFhM0d4Y01fMmNITXpFVm5ONU1xNDNpNVpvckd6M3F0SUNVdzJWZGJrZG96akR3ak1nemJsbDVpVHVMTlhCZ0Y5?oc=5",
+      "date": "Sun, 20 Dec 2026 08:05:49 GMT",
+      "source": "Google News",
+      "confidence": "medium",
+      "reviewed": false
+    },
+    {
+      "personId": "p020",
+      "personName": "陈向东",
+      "detectedEvent": "入职",
+      "eventType": "join",
+      "company": "新东方是他明明在读硕士",
+      "title": "﻿高途CEO陈向东早年师范中专毕业 加入新东方是他明明在读硕士 - 手机新浪网",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQU3g0NmRRVEEyeExzZUowLUZubS1pSWlUWUtVdmpDNTN1QTNTN0pjNUc5Q2ZCZk1uR0QtOFcwb3JrUFJRc1p6ei1Ta0ItRW55UTJsS2FnYllZS2ZRdGs0ZTZLYU5qRlZpdGJOcXlqd002YmFfSDZISGgtd0o4NEludU9BV21vX2RfNkMzUW1xYzFRTS1fLVB3MFc4ZmhsbUJVUVkzXzljbEcxal9LUmJ1RV9yR0Fpdmxmb3l0R05BYUlMUzBSaFhsOWFYU2ZfTWNjT3lUV2FJSk1maDYwX0t4amtOejBTcjl6VFBhY2xjT2hLNTQ?oc=5",
+      "date": "Mon, 21 Dec 2026 16:41:31 GMT",
       "source": "Google News",
       "confidence": "medium",
       "reviewed": false
